@@ -4,6 +4,8 @@ Play Dota 2 on a local network with no Steam, no internet, and no account requir
 
 `Loader.exe` temporarily patches your own Dota 2 networking DLL, launches the game through a Steam emulator, and reverts every change the moment Dota 2 closes — your files are always left exactly as they were.
 
+![Screenshot](./Screenshot.png)
+
 ---
 
 ## Requirements
