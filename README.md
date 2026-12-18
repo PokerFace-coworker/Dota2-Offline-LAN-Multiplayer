@@ -1,4 +1,4 @@
-# Dota 2 Offline LAN Launcher
+# Dota 2 Offline LAN Launcher (Dec 2026)
 
 Play Dota 2 on a local network with no Steam, no internet, and no account required.
 
