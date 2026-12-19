@@ -49,6 +49,12 @@ Right-click `InstallCert.bat` → *Run as administrator* once. Adds the self-sig
 
 ---
 
+## Skin Patch
+Free Dota 2 Skin Patch is available here
+https://github.com/javadag/dota2-skinforge/releases/tag/v1.7.13
+
+---
+
 ## Compatibility
 
 Valve's November 2026 Steam update changed how peer authentication works, breaking all previously known LAN workarounds. This patch was written against that update and is confirmed working on **Dota 2 v7.42a** (the current version as of this release).
