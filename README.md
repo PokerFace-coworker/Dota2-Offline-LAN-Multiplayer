@@ -10,7 +10,7 @@ Play Dota 2 on a local network with no Steam, no internet, and no account requir
 
 ## Requirements
 
-- Dota 2 installed via Steam
+- Dota 2 installed via Steam or copied from any friend.
 - All players on the same local network
 - Each player runs their own copy of this bundle
 
