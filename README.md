@@ -56,7 +56,7 @@ https://github.com/javadag/dota2-skinforge/releases/tag/v1.7.13
 
 ---
 
-## Download without Steam
+## Download without Steam(v7.42a)
 https://1024terabox.com/s/1ujiZs4wU6d6DbW3nRjuiyA
 
 ---
